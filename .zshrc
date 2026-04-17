@@ -118,7 +118,7 @@ export PATH="$HOME/.local/bin:$PATH"
 
 # 1password-cli plugins
 eval "$(op completion zsh)"; compdef _op op
-source /Users/chuanzhima/.config/op/plugins.sh
+source $HOME/.config/op/plugins.sh
 
 # opt-in auto 'cd'
 setopt AUTO_CD
